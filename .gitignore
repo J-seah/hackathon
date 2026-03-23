@@ -1,0 +1,7 @@
+fulltext_xml/
+fulltext_txt/
+data/
+models/
+*.csv
+*.pkl
+__pycache__/
